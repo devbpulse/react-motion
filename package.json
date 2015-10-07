@@ -39,8 +39,8 @@
     "webpack-dev-server": "^1.10.1"
   },
   "scripts": {
-    "start": "node server.js",
-    "build-demos": "webpack",
+    "start": "node init && node server.js",
+    "build-demos": "node init && webpack",
     "lint": "eslint --ext .js,.jsx .",
     "prerelease": "rm -rf lib && babel src --out-dir lib && webpack --config webpack.prod.config.js",
     "test": "karma start ./karma.conf.js --single-run",
