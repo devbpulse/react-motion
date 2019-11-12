@@ -13,3 +13,4 @@ bower_components
 
 /demos/**/all.*
 dist
+config.bat
